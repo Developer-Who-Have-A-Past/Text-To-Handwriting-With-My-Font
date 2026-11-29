@@ -29,7 +29,7 @@ Distributed under the MIT License. See [LICENSE](https://github.com/Developer-Wh
 
 ## 🙏 Credits
 
-Based on the original [text-to-handwriting](https://github.com/saurabhdaware/text-to-handwriting) project by Saurabh Daware.
+Based on the original [text-to-handwriting](https://github.com/Developer-Who-Have-A-Past/ShareME) project by Saurabh Daware.
 
 ## 📬 Contact
 
