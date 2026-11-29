@@ -9,6 +9,8 @@ import {
   deleteAll
 } from './generate-images.mjs';
 import { setInkColor, toggleDrawCanvas } from './utils/draw.mjs';
+import { initHandwritingUpload } from './utils/handwriting-upload.mjs';
+import { initDocumentImport } from './utils/document-import-ui.mjs';
 
 /**
  *
@@ -158,6 +160,9 @@ for (const eventSelector in EVENT_MAP) {
       EVENT_MAP[eventSelector].action
     );
 }
+
+initHandwritingUpload();
+initDocumentImport();
 
 /**
  * This makes toggles, accessible.

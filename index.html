@@ -130,6 +130,17 @@
               <div>
                 <h2 style="margin-top: 0px;">Input</h2>
                 <label class="block" for="note">Type/Paste text here</label>
+                <div class="import-row">
+                  <label class="block" for="doc-file"
+                    >Or import a file <small>(.txt, .docx, .doc, .pdf)</small></label
+                  >
+                  <input
+                    accept=".txt,.md,.docx,.doc,.pdf"
+                    type="file"
+                    id="doc-file"
+                  />
+                  <p id="doc-status" role="status" aria-live="polite"></p>
+                </div>
               </div>
 
               <div class="flex-1 page-container">
@@ -239,6 +250,36 @@
                     </label>
                     <input accept=".ttf, .otf" type="file" id="font-file" />
                   </div>
+                </div>
+              </fieldset>
+
+              <!-- Convert using the visitor's own handwriting -->
+              <fieldset id="hw-upload">
+                <legend>Use your own handwriting</legend>
+                <ol class="hw-steps">
+                  <li>
+                    <button type="button" id="hw-download-template">
+                      Download template
+                    </button>
+                    <small>Print it on A4.</small>
+                  </li>
+                  <li>
+                    Write each character in its box with a dark pen, then take a
+                    straight, well-lit photo (or scan) with all 4 black corner
+                    squares visible.
+                  </li>
+                  <li>
+                    <label class="block" for="hw-sheet">Upload the photo</label>
+                    <input accept="image/*" type="file" id="hw-sheet" />
+                  </li>
+                </ol>
+                <p id="hw-status" role="status" aria-live="polite"></p>
+                <div id="hw-preview"></div>
+                <div class="hw-actions">
+                  <button type="button" id="hw-download-font" disabled>
+                    Download font (.ttf)
+                  </button>
+                  <button type="button" id="hw-remove" disabled>Remove</button>
                 </div>
               </fieldset>
 
@@ -423,8 +464,12 @@
         <div>
           <ul>
             <li>
-              To use your handwriting, you will have to generate font of your
-              handwriting.
+              Easiest way: use <b>Use your own handwriting</b> in the
+              customizations section. Download the template, fill it in,
+              upload a photo, and the site makes your font for you.
+            </li>
+            <li>
+              Already have a font of your handwriting? Use the options below.
             </li>
             <li>
               There are websites like

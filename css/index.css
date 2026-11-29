@@ -476,3 +476,61 @@ input[type='file']::before {
     margin-top: 10px;
   }
 }
+
+/* Use your own handwriting */
+#hw-upload .hw-steps {
+  margin: 0 0 10px;
+  padding-left: 20px;
+  font-size: 0.9rem;
+}
+#hw-upload .hw-steps li {
+  margin-bottom: 8px;
+}
+#hw-upload button {
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid var(--font-color-primary);
+  background: transparent;
+  color: var(--font-color-primary);
+}
+#hw-upload button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+#hw-upload .hw-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+#hw-status {
+  font-size: 0.85rem;
+  margin: 6px 0;
+}
+#hw-status[data-kind='error'] {
+  color: var(--font-color-delete);
+}
+#hw-status[data-kind='ok'] {
+  color: #2e8b57;
+}
+#hw-preview canvas {
+  display: block;
+  border: 1px solid var(--elevation-background);
+  background: #fff;
+}
+
+/* Import text from a file */
+.import-row {
+  margin: 8px 0 12px;
+}
+#doc-status {
+  font-size: 0.85rem;
+  margin: 6px 0 0;
+}
+#doc-status[data-kind='error'] {
+  color: var(--font-color-delete);
+}
+#doc-status[data-kind='ok'] {
+  color: #2e8b57;
+}
