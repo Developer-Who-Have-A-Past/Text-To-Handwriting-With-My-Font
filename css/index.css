@@ -106,6 +106,21 @@ body.dark {
   line-height: 1.6;
 }
 
+@font-face {
+  font-family: "CursiveHandwriting";
+  src: url("CursiveHandwriting.woff") format("woff"),
+       url("CursiveHandwriting.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.handwriting {
+  font-family: "CursiveHandwriting", cursive;
+  font-size: 32px;
+  line-height: 1.5;
+}
+
 // Here
 /* Default CSS Changes */
 * {
