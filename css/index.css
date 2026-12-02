@@ -91,6 +91,20 @@ body.dark {
   line-height: 1.4;
 }
 
+@font-face {
+  font-family: "AshHandwriting";
+  src: url("AshHandwriting.woff") format("woff"),
+       url("AshHandwriting.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.handwriting {
+  font-family: "AshHandwriting", cursive;
+  font-size: 32px;
+  line-height: 1.6;
+}
 
 // Here
 /* Default CSS Changes */
