@@ -9,7 +9,7 @@ body {
   --elevation-background: #f3f3f3;
   --link-color: #006eb8;
   --font-family-primary: 'Roboto', Arial;
-  --handwriting-font: 'Homemade Apple', cursive;
+  --handwriting-font: 'AshHandwriting', 'Homemade Apple', cursive;
   --primary-color: #1a73e8;
   --ink-color: #000f55;
   --label-color: #333;
@@ -34,109 +34,70 @@ body.dark {
   --delete-button-borders: #e76f7b;
   --font-color-delete: #e76f7b;
 }
+/* ===== Fonts =====
+   Font files live in /fonts, so paths from this css/ folder start with ../fonts/ */
 @font-face {
   font-family: 'Hindi_Font';
-  src: url(../fonts/Hindi_Type.ttf);
+  src: url('../fonts/Hindi_Type.ttf');
 }
 
-/* Ashish's own handwriting: drop the generated font at fonts/MyHandwriting.ttf */
+/* Own handwriting fonts (generated from handwriting sheets).
+   Use these names in the font dropdown / --handwriting-font, e.g.
+   'AshHandwriting', cursive */
+@font-face {
+  font-family: 'AshHandwriting';
+  src: url('../fonts/AshHandwriting.woff') format('woff'),
+       url('../fonts/AshHandwriting.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CursiveHandwriting';
+  src: url('../fonts/CursiveHandwriting.woff') format('woff'),
+       url('../fonts/CursiveHandwriting.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ClassNotesHandwriting';
+  src: url('../fonts/ClassNotesHandwriting.woff') format('woff'),
+       url('../fonts/ClassNotesHandwriting.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NotebookHandwriting';
+  src: url('../fonts/NotebookHandwriting.woff') format('woff'),
+       url('../fonts/NotebookHandwriting.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MyHandwriting';
+  src: url('../fonts/MyHandwriting.woff') format('woff'),
+       url('../fonts/MyHandwriting.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @font-face {
   font-family: 'My_Handwriting';
-  src: url(../fonts/MyHandwriting.ttf) format('truetype');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "NotebookHandwriting";
-  src: url("NotebookHandwriting.woff") format("woff"),
-       url("NotebookHandwriting.ttf") format("truetype");
+  src: url('../fonts/MyHandwriting.woff') format('woff'),
+       url('../fonts/MyHandwriting.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 
-.handwriting {
-  font-family: "NotebookHandwriting", cursive;
-  font-size: 32px;
-  line-height: 1.4;
-}
-
-@font-face {
-  font-family: "MyHandwriting";
-  src: url("MyHandwriting.woff") format("woff"),
-       url("MyHandwriting.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-.handwriting {
-  font-family: "MyHandwriting", cursive;
-  font-size: 32px;
-  line-height: 1.3;
-}
-
-@font-face {
-  font-family: "ClassNotesHandwriting";
-  src: url("ClassNotesHandwriting.woff") format("woff"),
-       url("ClassNotesHandwriting.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-.handwriting {
-  font-family: "ClassNotesHandwriting", cursive;
-  font-size: 32px;
-  line-height: 1.4;
-}
-
-@font-face {
-  font-family: "AshHandwriting";
-  src: url("AshHandwriting.woff") format("woff"),
-       url("AshHandwriting.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-.handwriting {
-  font-family: "AshHandwriting", cursive;
-  font-size: 32px;
-  line-height: 1.6;
-}
-
-@font-face {
-  font-family: "CursiveHandwriting";
-  src: url("CursiveHandwriting.woff") format("woff"),
-       url("CursiveHandwriting.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-.handwriting {
-  font-family: "CursiveHandwriting", cursive;
-  font-size: 32px;
-  line-height: 1.5;
-}
-
-@font-face {
-  font-family: "AshHandwriting";
-  src: url("AshHandwriting.woff") format("woff"),
-       url("AshHandwriting.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-.handwriting {
-  font-family: "AshHandwriting", cursive;
-  font-size: 32px;
-  line-height: 1.6;
-}
-
-// Here
 /* Default CSS Changes */
 * {
   box-sizing: border-box;
