@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "MyHandwriting";
+  src: url("MyHandwriting.woff") format("woff"),
+       url("MyHandwriting.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.handwriting {
+  font-family: "MyHandwriting", cursive;
+  font-size: 32px;
+  line-height: 1.3;
+}
