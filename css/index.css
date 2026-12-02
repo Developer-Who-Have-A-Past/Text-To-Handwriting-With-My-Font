@@ -46,6 +46,22 @@ body.dark {
   font-display: swap;
 }
 
+@font-face {
+  font-family: "NotebookHandwriting";
+  src: url("NotebookHandwriting.woff") format("woff"),
+       url("NotebookHandwriting.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.handwriting {
+  font-family: "NotebookHandwriting", cursive;
+  font-size: 32px;
+  line-height: 1.4;
+}
+
+// Here
 /* Default CSS Changes */
 * {
   box-sizing: border-box;
